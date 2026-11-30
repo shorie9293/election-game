@@ -13,7 +13,7 @@ void main() {
     expect(kAboutInfo.version, match!.group(1));
   });
 
-  test('リリース版数は 1.0.61+68（入力長上限の版）', () {
-    expect(kAboutInfo.version, '1.0.61+68');
+  test('リリース版数は 1.0.62+69（入力長上限の版）', () {
+    expect(kAboutInfo.version, '1.0.62+69');
   });
 }
